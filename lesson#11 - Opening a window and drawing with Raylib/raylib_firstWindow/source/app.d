@@ -9,7 +9,7 @@ void main() {
 	InitWindow(720, 640, "Dlang Raylib Window");
 
 	// loading texture
-	Texture2D image = LoadTexture("car.png");
+	Texture2D image = LoadTexture("../../assets/images/car_640.png");
 	// resizing the texture
 	image.width = image.height = 240;
 

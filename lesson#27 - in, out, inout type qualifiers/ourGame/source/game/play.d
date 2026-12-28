@@ -16,7 +16,7 @@ class Play: IState {
 	}
 	
     this() {
-    	texPlayer = LoadTexture(getcwd.buildPath("../../assets/Evil Wizard/Sprites/Idle.png").toStringz);
+    	texPlayer = LoadTexture(getcwd.buildPath("../../assets/spritesheets/evilWizard/Idle.png").toStringz);
     	player = new Player(texPlayer, Rectangle(0, 0, 256, 256), Vector2(0, 0));
     }
     

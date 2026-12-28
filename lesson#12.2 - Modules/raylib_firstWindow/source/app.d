@@ -10,7 +10,7 @@ void main() {
 	SetTargetFPS(30); // frames per second
 
 	// initialization using a constructor
-	Entity entity = Entity("car.png", 100, 50);
+	Entity entity = Entity("../../assets/images/car_320.png", 100, 50);
 
 	/* manual initialization
 		entity.tex = LoadTexture(path.toStringz);

@@ -13,8 +13,8 @@ void main() {
 	SetMouseScale(1.0, 1.0);
 
 	// load textures => x and o
-	Texture2D tcross = LoadTexture("res/cross.png");
-	Texture2D tnought = LoadTexture("res/nought.png");
+	Texture2D tcross = LoadTexture("../../assets/tictactoe/cross.png");
+	Texture2D tnought = LoadTexture("../../assets/tictactoe/nought.png");
 
 	// initialize squares using Square() constructor assinging the corresponding x and y position
 	Square[3][3] squares;

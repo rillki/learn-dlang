@@ -2,7 +2,7 @@
 Hi! Join me on the journey of creating 2d games from scratch in D programming language! We will start from making simple console games in D. Then, as we learn enough features of D language, we will download Raylib graphics library and start making 2D Games!
 
 <div align="center">
-    <img src="img/thumbnail_.jpg" height="480" align="center"></img>
+    <img src="assets/img/thumbnail_.jpg" height="480" align="center"></img>
 </div>
 
 #### Youtube tutorial
@@ -21,6 +21,7 @@ Take the Dlang Tour: https://tour.dlang.org/
 - Raylib graphics library
 
 #### Build and run
+Run from inside a lesson's project folder (where `dub.json` is). Images are loaded from the shared [assets](assets) folder.
 ```
 dub run raylib-d:install
 dub

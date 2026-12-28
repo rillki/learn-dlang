@@ -16,7 +16,7 @@ class Play: IState {
 	}
 	
     this() {
-    	texPlayer = LoadTexture(getcwd.buildPath("../../assets/PNG/Player/player_tilesheet.png").toStringz);
+    	texPlayer = LoadTexture(getcwd.buildPath("../../assets/spritesheets/adventurer/player_tilesheet.png").toStringz);
     	player = new Player(texPlayer, Rectangle(0, 0, 80, 110), Vector2(0, 0));
     }
     
